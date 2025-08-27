@@ -1,0 +1,294 @@
+
+:root{
+  --bg:#f6f7f8;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#b71c1c;
+  --border:#e6e7e8;
+  --font-sans: Arial, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue';
+}
+
+.rh-root{background:var(--bg);min-height:100vh;font-family:var(--font-sans);color:#111}
+.rh-topbar{display:flex;align-items:center;gap:20px;padding:18px 28px;border-bottom:1px solid var(--border);background:#fff}
+.rh-brand{font-weight:700}
+.rh-tabs{display:flex;gap:8px;margin-left:8px}
+.rh-tab{background:transparent;border:1px solid transparent;padding:8px 12px;border-radius:20px;font-size:14px;cursor:pointer}
+.rh-tab.active{background:#fff;color:#000;border:1px solid var(--border);box-shadow:0 1px 0 rgba(0,0,0,0.03)}
+.rh-actions{margin-left:auto}
+
+.rh-main {
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  gap: 48px;
+  padding: 24px;
+  max-width: 1200px;
+  margin: 18px auto;
+}
+.rh-left{min-width:0}
+.rh-right {
+  display: flex;
+  flex-direction: column;
+  margin-top: 32px;
+}
+
+.rh-card{
+  padding:0;
+  border:none;
+  background:none;
+  box-shadow:none;
+  border-radius:0;
+}
+.rh-section-title{font-size:16px;font-weight:700;margin-bottom:10px}
+.rh-label{display:block;font-size:13px;color:var(--muted);margin-bottom:10px}
+.rh-input{width:100%;padding:10px 12px;border-radius:8px;border:1px solid var(--border);margin-top:6px;font-size:14px}
+.rh-textarea{width:100%;min-height:88px;padding:10px 12px;border-radius:8px;border:1px solid var(--border);margin-top:6px;font-size:14px}
+.rh-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rh-row{display:flex;gap:10px;margin-top:12px}
+.rh-row.space-between{justify-content:space-between}
+.rh-inline{display:flex;gap:8px;align-items:center}
+.rh-btn{padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:#fff;cursor:pointer}
+.rh-btn.primary{background:var(--accent);color:#fff;border:none}
+.rh-btn.ghost{background:transparent;border:1px dashed var(--border)}
+
+.rh-list{margin-top:12px}
+.rh-list-item{display:flex;justify-content:space-between;align-items:center;padding:10px;border-radius:8px;border:1px solid var(--border);margin-bottom:8px}
+.bold{font-weight:700}
+.muted{color:var(--muted);font-size:13px}
+
+/* Skills */
+.rh-skill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.rh-skill{background:#fff;border:1px solid var(--border);padding:6px 10px;border-radius:20px;display:inline-flex;align-items:center;gap:8px}
+.rh-skill-del{background:transparent;border:none;cursor:pointer;font-weight:700}
+
+/* Preview */
+.rh-preview-header{font-size:14px;font-weight:700;margin-bottom:10px}
+.rh-preview{
+  background:var(--card);
+  border-radius:10px;
+  border:1px solid var(--border);
+  padding:18px;
+  min-height:540px;
+  overflow:auto;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  max-width:100%;
+  margin-bottom:32px;
+}
+.resume-paper {
+  width:100%;
+  max-width:700px;
+  margin:0 auto;
+  background:#fff;
+  padding:28px;
+  border:1px solid #efefef;
+  flex-direction: column;
+  gap: 18px;
+  font-family: Times New Roman, Times, serif;
+  font-size: 15px;
+  color: #222;
+}
+@media (max-width: 800px) {
+  .resume-paper {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 16px;
+  }
+  .rh-preview {
+    padding: 0;
+    margin-bottom: 24px;
+  }
+  .rh-main {
+    padding: 8px;
+  }
+}
+.rp-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+.rp-name {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 4px;
+}
+.rp-contact {
+  font-size: 13px;
+  color: #222;
+  text-align: center;
+  margin-bottom: 2px;
+}
+.rp-badge {
+  display: none;
+}
+.rp-section {
+  margin-top: 0;
+  padding-top: 0;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+.rp-title {
+  font-weight: bold;
+  font-size: 16px;
+  color: #222;
+  margin-bottom: 2px;
+  margin-top: 18px;
+  position: relative;
+  text-align: left;
+  padding-bottom: 2px;
+}
+.rp-title:after {
+  content: "";
+  display: block;
+  border-bottom: 1.5px solid #222;
+  margin-top: 2px;
+}
+.rp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-left: 18px;
+}
+.rp-item {
+  padding-bottom: 0;
+}
+.rp-item-head {
+  display: flex;
+  justify-content: flex-start;
+  gap: 8px;
+}
+.rp-date {
+  color: #222;
+  font-size: 13px;
+  margin-left: 8px;
+}
+.rp-body {
+  font-size: 15px;
+  color: #222;
+  white-space: pre-wrap;
+  margin-top: 0;
+}
+.rp-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-left: 18px;
+}
+.rp-skill {
+  font-size: 15px;
+  color: #222;
+  font-weight: normal;
+  border: none;
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  display: list-item;
+  list-style-type: disc;
+  margin-left: 18px;
+}
+.rp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+}
+.rp-name {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #222;
+}
+.rp-contact {
+  font-size: 14px;
+  color: #888;
+  margin-top: 8px;
+}
+.rp-badge {
+  font-size: 16px;
+  font-weight: 600;
+  color: #b71c1c;
+  background: #f6f7f8;
+  padding: 6px 18px;
+  border-radius: 20px;
+  border: 1px solid #e0e0e0;
+}
+.rp-section {
+  margin-top: 0;
+  padding-top: 0;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+}
+.rp-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #b71c1c;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+.rp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.rp-item {
+  padding-bottom: 6px;
+}
+.rp-item-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.rp-date {
+  color: #888;
+  font-size: 13px;
+  margin-left: 8px;
+}
+.rp-body {
+  font-size: 15px;
+  color: #222;
+  white-space: pre-wrap;
+  margin-top: 4px;
+}
+.rp-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.rp-skill {
+  border: 1px solid #e0e0e0;
+  background: #f6f7f8;
+  padding: 7px 14px;
+  border-radius: 16px;
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+.rp-header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:10px}
+.rp-name{font-size:22px;font-weight:800}
+.rp-contact{font-size:13px;color:var(--muted);margin-top:6px}
+.rp-section{margin-top:16px}
+.rp-title{font-weight:700;font-size:12px;color:var(--muted);margin-bottom:8px}
+.rp-list{display:flex;flex-direction:column;gap:10px}
+.rp-item .rp-item-head{display:flex;justify-content:space-between;gap:12px}
+.rp-item .rp-date{color:var(--muted);font-size:12px;margin-left:8px}
+.rp-body{font-size:14px;color:#222;white-space:pre-wrap}
+.rp-skills{display:flex;flex-wrap:wrap;gap:8px}
+.rp-skill{border:1px solid var(--border);padding:6px 10px;border-radius:16px;font-size:13px}
+
+.rh-preview-footer{margin-top:12px;display:flex;justify-content:flex-end}
+
+/* small screens */
+@media (max-width: 960px){
+  .rh-main{grid-template-columns:1fr; padding:14px}
+  .rh-right{order:2}
+  .resume-paper{padding:16px}
+}
